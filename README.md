@@ -10,6 +10,7 @@ I build clean, fast, fully responsive web interfaces. B.A. in Computer Engineeri
 
 | Project | Stack | Live Demo |
 |---------|-------|-----------|
+| 💈 [TrimTime](https://github.com/liyevv5511-bot/trimtime) — barbershop booking app with custom calendar, time slots & booking management | React, TypeScript, Vite | [Live](https://trimtime-three.vercel.app) |
 | 🛍️ [LuxeShop](https://github.com/liyevv5511-bot/luxeshop) — e-commerce storefront with cart, filters & light/dark theme | React, Vite | [Live](https://luxeshop-gules.vercel.app) |
 | 📊 [NovaSaaS](https://github.com/liyevv5511-bot/novasaas) — SaaS landing + real-time analytics dashboard | React, Tailwind | [Live](https://liyevv5511-bot.github.io/novasaas/) |
 | 📝 [Smart Exam](https://github.com/liyevv5511-bot/smart-exam) — interactive exam/quiz platform | TypeScript, React | [Live](https://smart-exam-six.vercel.app) |
