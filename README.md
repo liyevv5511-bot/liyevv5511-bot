@@ -30,7 +30,6 @@ Tools for Data Science — IBM / Coursera (2026)
 ## 📫 Contact
 
 LinkedIn: [linkedin.com/in/ali-aliyev-982b88412](https://www.linkedin.com/in/ali-aliyev-982b88412/)<br>
-Fiverr: [fiverr.com/ali_aliyev2](https://www.fiverr.com/ali_aliyev2)<br>
 Email: liyevv5511@gmail.com
 
 💬 Open to freelance projects: landing pages, business websites, React/Vue UI, Figma-to-code.
